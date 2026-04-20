@@ -12,3 +12,4 @@ C:\Users\lekeu\DSAInterview\StackBasic\obj\Debug\net9.0\refint\StackBasic.dll
 C:\Users\lekeu\DSAInterview\StackBasic\obj\Debug\net9.0\StackBasic.pdb
 C:\Users\lekeu\DSAInterview\StackBasic\obj\Debug\net9.0\StackBasic.genruntimeconfig.cache
 C:\Users\lekeu\DSAInterview\StackBasic\obj\Debug\net9.0\ref\StackBasic.dll
+C:\Users\lekeu\DSAInterview\StackBasic\obj\Debug\net9.0\StackBasic.sourcelink.json
