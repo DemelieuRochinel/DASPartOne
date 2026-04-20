@@ -1,0 +1,14 @@
+C:\Users\lekeu\DSAInterview\StackBasic\bin\Debug\net9.0\StackBasic.exe
+C:\Users\lekeu\DSAInterview\StackBasic\bin\Debug\net9.0\StackBasic.deps.json
+C:\Users\lekeu\DSAInterview\StackBasic\bin\Debug\net9.0\StackBasic.runtimeconfig.json
+C:\Users\lekeu\DSAInterview\StackBasic\bin\Debug\net9.0\StackBasic.dll
+C:\Users\lekeu\DSAInterview\StackBasic\bin\Debug\net9.0\StackBasic.pdb
+C:\Users\lekeu\DSAInterview\StackBasic\obj\Debug\net9.0\StackBasic.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lekeu\DSAInterview\StackBasic\obj\Debug\net9.0\StackBasic.AssemblyInfoInputs.cache
+C:\Users\lekeu\DSAInterview\StackBasic\obj\Debug\net9.0\StackBasic.AssemblyInfo.cs
+C:\Users\lekeu\DSAInterview\StackBasic\obj\Debug\net9.0\StackBasic.csproj.CoreCompileInputs.cache
+C:\Users\lekeu\DSAInterview\StackBasic\obj\Debug\net9.0\StackBasic.dll
+C:\Users\lekeu\DSAInterview\StackBasic\obj\Debug\net9.0\refint\StackBasic.dll
+C:\Users\lekeu\DSAInterview\StackBasic\obj\Debug\net9.0\StackBasic.pdb
+C:\Users\lekeu\DSAInterview\StackBasic\obj\Debug\net9.0\StackBasic.genruntimeconfig.cache
+C:\Users\lekeu\DSAInterview\StackBasic\obj\Debug\net9.0\ref\StackBasic.dll
